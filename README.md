@@ -1,5 +1,9 @@
 # HabitGrid — habit tracker
 
+<img src="docs/flyer.png" alt="habitgrid flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/habitgrid/releases/latest)**
+
 Dark navy habit tracker built around a GitHub-style grid.
 
 ## Features
